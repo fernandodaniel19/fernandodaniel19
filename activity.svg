@@ -1,5 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="204" viewBox="0 0 1080 204" font-family="Arial,sans-serif">
-<title>Pachamole · 19 pull requests opened, 15 merged · November–December 2026</title>
-<rect width="1080" height="204" rx="18" fill="#0c1e30"/><text x="40" y="40" fill="#bed6ea" font-size="18" font-weight="bold" letter-spacing="2">PACHAMOLE  /  2026</text><text x="40" y="117" font-size="58" font-weight="bold" fill="#74afff">19</text><text x="250" y="117" font-size="58" font-weight="bold" fill="#63edca">15</text><g fill="#e6eff9" font-size="22"><text x="40" y="159">PRs opened</text><text x="250" y="159">PRs merged</text></g><path d="M438 34V170 M490 46H1000 M490 96H1000 M490 146H1000" stroke="#2b4157"/><g fill="#b4cde1" font-size="17"><text x="490" y="29">Cumulative pull requests</text><text x="490" y="178">Nov 23</text><text x="1000" y="178" text-anchor="end">Dec 18</text><text x="1014" y="55" fill="#74afff">19</text><text x="1014" y="78" fill="#63edca">15</text></g>
-<path d="M490 146 H510 V141 H551 V136 H592 V131 H653 V126 H653 V121 H674 V116 H674 V111 H714 V106 H755 V101 H796 V96 H878 V91 H878 V86 H878 V81 H878 V76 H959 V71 H959 V66 H959 V61 H959 V56 H959 V51 H1000" fill="none" stroke="#74afff" stroke-width="4" stroke-linejoin="round"/>
-<path d="M490 146 H510 V141 H572 V136 H612 V131 H653 V126 H653 V121 H674 V116 H674 V111 H755 V106 H857 V101 H898 V96 H959 V91 H959 V86 H959 V81 H980 V76 H980 V71 H1000" fill="none" stroke="#63edca" stroke-width="4" stroke-linejoin="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 294" width="1080" height="294">
+<rect width="1080" height="294" rx="20" fill="#0b192c"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="36" y="45" fill="#53e3ce" font-size="19" font-weight="700" text-anchor="start">GITHUB   /   ALL YEARS</text>
+<text x="1044" y="45" fill="#a8bed6" font-size="18" font-weight="400" text-anchor="end">Updated 31 Dec 2026 UTC</text>
+<text x="36" y="105" fill="#f5faff" font-size="40" font-weight="700" text-anchor="start">37 contributions</text>
+<rect x="548.0" y="134.85714285714286" width="238.0" height="3.142857142857143" rx="3" fill="#207c88"/>
+<text x="667.0" y="126.85714285714286" fill="#53e3ce" font-size="17" font-weight="600" text-anchor="middle">2</text>
+<text x="667.0" y="160" fill="#a8bed6" font-size="16" font-weight="400" text-anchor="middle">2025</text>
+<rect x="798.0" y="83.0" width="238.0" height="55.0" rx="3" fill="#207c88"/>
+<text x="917.0" y="75.0" fill="#53e3ce" font-size="17" font-weight="600" text-anchor="middle">35</text>
+<text x="917.0" y="160" fill="#a8bed6" font-size="16" font-weight="400" text-anchor="middle">2026</text>
+<text x="36" y="145" fill="#a8bed6" font-size="21" font-weight="400" text-anchor="start">Across repositories on GitHub</text>
+<path d="M36 181H1044" stroke="#29435e"/>
+<text x="36" y="232" fill="#53e3ce" font-size="34" font-weight="700" text-anchor="start">14</text>
+<text x="36" y="265" fill="#a8bed6" font-size="20" font-weight="400" text-anchor="start">Commits</text>
+<text x="243" y="232" fill="#53e3ce" font-size="34" font-weight="700" text-anchor="start">19</text>
+<text x="243" y="265" fill="#a8bed6" font-size="20" font-weight="400" text-anchor="start">Pull requests</text>
+<text x="450" y="232" fill="#53e3ce" font-size="34" font-weight="700" text-anchor="start">0</text>
+<text x="450" y="265" fill="#a8bed6" font-size="20" font-weight="400" text-anchor="start">Issues</text>
+<text x="657" y="232" fill="#53e3ce" font-size="34" font-weight="700" text-anchor="start">0</text>
+<text x="657" y="265" fill="#a8bed6" font-size="20" font-weight="400" text-anchor="start">Reviews</text>
+<text x="864" y="232" fill="#53e3ce" font-size="34" font-weight="700" text-anchor="start">3</text>
+<text x="864" y="265" fill="#a8bed6" font-size="20" font-weight="400" text-anchor="start">Repos created</text>
+</g></svg>
