@@ -20,9 +20,9 @@ A **C# and ASP.NET Core MVC** application for managing projects and tasks. It us
 
 ## GitHub activity
 
-[![My Pachamole contributions from November 23 to December 18, 2026, UTC. I opened 19 pull requests and 15 were merged.](./activity.svg)](https://github.com/maycol18ap/Pachamole/pulls?q=is%3Apr+author%3Afernandodaniel19)
+[![All-time GitHub contributions across repositories, updated daily](./activity.svg)](https://github.com/fernandodaniel19/fernandodaniel19/actions/workflows/activity.yml)
 
-[All my pull requests](https://github.com/pulls?q=is%3Apr+author%3Afernandodaniel19) · [Merged work in Pachamole](https://github.com/maycol18ap/Pachamole/pulls?q=is%3Apr+is%3Amerged+author%3Afernandodaniel19) · [Repositories](https://github.com/fernandodaniel19?tab=repositories)
+[Pull requests](https://github.com/pulls?q=is%3Apr+author%3Afernandodaniel19) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Afernandodaniel19) · [Issues](https://github.com/issues?q=is%3Aissue+author%3Afernandodaniel19) · [Repositories](https://github.com/fernandodaniel19?tab=repositories)
 
 ## Technical toolkit
 
