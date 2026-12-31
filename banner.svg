@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="280" viewBox="0 0 1080 280" font-family="Arial,sans-serif">
+<title>Fernando Daniel Hurtado Ribera · Backend Developer</title>
+<defs><linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#091523"/><stop offset="1" stop-color="#103043"/></linearGradient><linearGradient id="line"><stop stop-color="#448bfc" stop-opacity="0"/><stop offset=".5" stop-color="#49baff"/><stop offset="1" stop-color="#5cf7cc"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#9ceaf7" opacity=".22"/></pattern><clipPath id="frame"><rect width="1080" height="280" rx="20"/></clipPath></defs>
+<style>@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}@keyframes trace{to{stroke-dashoffset:-650}}@media(prefers-reduced-motion:no-preference){.pulse{animation:pulse 5s ease-in-out infinite}.trace{animation:trace 11s linear infinite}}</style>
+<g clip-path="url(#frame)"><rect width="1080" height="280" fill="url(#bg)"/><rect x="648" width="432" height="280" fill="url(#dots)"/>
+<path d="M 515 300 C 695 300 720 -58 849 106 S 1025 210 1150 -75" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.78"/>
+<path d="M 515 297 C 695 294 720 -49 849 111 S 1025 198 1150 -67" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.76"/>
+<path d="M 515 294 C 695 288 720 -40 849 116 S 1025 186 1150 -59" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.74"/>
+<path d="M 515 291 C 695 282 720 -31 849 121 S 1025 174 1150 -51" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.71"/>
+<path d="M 515 288 C 695 276 720 -22 849 126 S 1025 162 1150 -43" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.69"/>
+<path d="M 515 285 C 695 270 720 -13 849 131 S 1025 150 1150 -35" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.67"/>
+<path d="M 515 282 C 695 264 720 -4 849 136 S 1025 138 1150 -27" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.65"/>
+<path d="M 515 279 C 695 258 720 5 849 141 S 1025 126 1150 -19" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.63"/>
+<path d="M 515 276 C 695 252 720 14 849 146 S 1025 114 1150 -11" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.60"/>
+<path d="M 515 273 C 695 246 720 23 849 151 S 1025 102 1150 -3" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.58"/>
+<path d="M 515 270 C 695 240 720 32 849 156 S 1025 90 1150 5" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.56"/>
+<path d="M 515 267 C 695 234 720 41 849 161 S 1025 78 1150 13" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.54"/>
+<path d="M 515 264 C 695 228 720 50 849 166 S 1025 66 1150 21" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.52"/>
+<path d="M 515 261 C 695 222 720 59 849 171 S 1025 54 1150 29" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.49"/>
+<path d="M 515 258 C 695 216 720 68 849 176 S 1025 42 1150 37" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.47"/>
+<path d="M 515 255 C 695 210 720 77 849 181 S 1025 30 1150 45" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.45"/>
+<path d="M 515 252 C 695 204 720 86 849 186 S 1025 18 1150 53" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.43"/>
+<path d="M 515 249 C 695 198 720 95 849 191 S 1025 6 1150 61" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.41"/>
+<path d="M 515 246 C 695 192 720 104 849 196 S 1025 -6 1150 69" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.38"/>
+<path d="M 515 243 C 695 186 720 113 849 201 S 1025 -18 1150 77" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.36"/>
+<path d="M 515 240 C 695 180 720 122 849 206 S 1025 -30 1150 85" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.34"/>
+<path d="M 515 237 C 695 174 720 131 849 211 S 1025 -42 1150 93" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.32"/>
+<path d="M 515 234 C 695 168 720 140 849 216 S 1025 -54 1150 101" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.30"/>
+<path d="M 515 231 C 695 162 720 149 849 221 S 1025 -66 1150 109" fill="none" stroke="url(#line)" stroke-width="1.6" opacity="0.27"/>
+<path class="trace" d="M515 300 C695 300 720 -58 849 106 S1025 210 1150 -75" stroke="#c2fff4" stroke-dasharray="52 598" stroke-width="3" fill="none"/>
+<g fill="#63efce"><circle cx="60" cy="54" r="5"/><circle class="pulse" cx="60" cy="54" r="10" fill="none" stroke="#63efce"/></g>
+<text x="83" y="60" font-size="18" letter-spacing="3" fill="#79f3d3" font-weight="bold">BACKEND DEVELOPER</text>
+<text x="49" y="131" font-size="56" font-weight="bold" letter-spacing="-1.8" fill="#f5fbff">Fernando Daniel</text><text x="49" y="188" font-size="56" font-weight="bold" letter-spacing="-1.8" fill="#f5fbff">Hurtado Ribera</text>
+<text x="52" y="239" font-size="23" fill="#b3ccdf">Systems Engineering Student  ·  Bolivia</text></g></svg>
