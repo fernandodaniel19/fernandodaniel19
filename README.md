@@ -37,6 +37,8 @@ I'm a Systems Engineering student from Bolivia with hands-on experience building
 ![Express](https://img.shields.io/badge/Express-20232A?style=flat-square&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
 
 **Web & development tools**
 
@@ -62,9 +64,9 @@ A collaborative application for managing food orders. My contributions concentra
 
 ### [MiniJira](https://github.com/fernandodaniel19/MiniJira) — Web application project
 
-A web development project using C#, HTML, CSS and JavaScript.
+A project and task management application built with ASP.NET Core MVC (.NET 8), C#, Entity Framework Core and SQL Server. It demonstrates the repository pattern, relational data modelling and authenticated CRUD workflows.
 
-[View repository](https://github.com/fernandodaniel19/MiniJira)
+[View repository and documentation](https://github.com/fernandodaniel19/MiniJira)
 
 ## Learning & interests
 
