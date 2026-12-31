@@ -1,26 +1,28 @@
-<div align="center">
+<img src="./banner.svg" width="100%" alt="Fernando Daniel Hurtado Ribera · Backend Developer · Systems Engineering Student in Bolivia" />
 
-# Fernando Daniel Hurtado Ribera
+<p align="center"><a href="#selected-projects">Projects</a> &nbsp; · &nbsp; <a href="#github-activity">GitHub activity</a> &nbsp; · &nbsp; <a href="#technical-toolkit">Technologies</a></p>
 
-**Systems Engineering Student · Backend Developer**
+I build REST APIs and database-backed applications. I’m especially interested in how systems handle repeated requests, protect private files and keep order data consistent.
 
-Building reliable software, secure APIs and data-driven solutions.
+## Selected projects
 
-[![GitHub](https://img.shields.io/badge/GitHub-%40fernandodaniel19-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fernandodaniel19)
-[![Featured project](https://img.shields.io/badge/Featured_Project-Pachamole-076B5C?style=flat-square)](https://github.com/maycol18ap/Pachamole)
-![Location](https://img.shields.io/badge/Based_in-Bolivia-0D47A1?style=flat-square)
+### [Pachamole](https://github.com/maycol18ap/Pachamole) · Backend contributor
 
-</div>
+I helped build the backend for a food ordering platform using **Node.js, Express, Prisma and PostgreSQL**. My work included preventing duplicate orders, validating requests and handling payment receipts privately.
 
----
+[Order creation](https://github.com/maycol18ap/Pachamole/pull/37) · [Private receipts](https://github.com/maycol18ap/Pachamole/pull/56) · [Automated tests](https://github.com/maycol18ap/Pachamole/pull/83) · [Live application](https://pachamole.up.railway.app/)
 
-## About me
+### [MiniJira](https://github.com/fernandodaniel19/MiniJira) · Project management
 
-I'm a Systems Engineering student from Bolivia with hands-on experience building backend services and collaborating on academic software projects. I enjoy turning requirements into maintainable solutions, with an emphasis on reliable APIs, database design and secure application development.
+A **C# and ASP.NET Core MVC** application for managing projects and tasks. It uses Entity Framework Core and SQL Server for relational data, ASP.NET Core Identity for authentication and a JSON endpoint for project details.
 
-- **Development:** Backend architecture, REST APIs and relational databases.
-- **Engineering practices:** Input validation, automated testing, version control and code review.
-- **Currently exploring:** Machine learning, exploratory data analysis and computer networks.
+[Source code](https://github.com/fernandodaniel19/MiniJira) · [Technical documentation in Spanish](https://github.com/fernandodaniel19/MiniJira/blob/main/WebApplication1/README.md)
+
+## GitHub activity
+
+[![My Pachamole contributions from November 23 to December 18, 2026, UTC. I opened 19 pull requests and 15 were merged.](./activity.svg)](https://github.com/maycol18ap/Pachamole/pulls?q=is%3Apr+author%3Afernandodaniel19)
+
+[All my pull requests](https://github.com/pulls?q=is%3Apr+author%3Afernandodaniel19) · [Merged work in Pachamole](https://github.com/maycol18ap/Pachamole/pulls?q=is%3Apr+is%3Amerged+author%3Afernandodaniel19) · [Repositories](https://github.com/fernandodaniel19?tab=repositories)
 
 ## Technical toolkit
 
@@ -48,26 +50,6 @@ I'm a Systems Engineering student from Bolivia with hands-on experience building
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square)
 
-## Selected projects
-
-### [Pachamole](https://github.com/maycol18ap/Pachamole) — Backend contributor
-
-A collaborative application for managing food orders. My contributions concentrate on the backend, including REST endpoints, database integration, input validation, order tracking and security-related features.
-
-**Highlights**
-
-- Node.js and Express API with PostgreSQL and Prisma.
-- Order management, administrative workflows and private payment receipt handling.
-- Automated tests and collaborative pull request workflows.
-
-[Source code](https://github.com/maycol18ap/Pachamole) · [Example contribution](https://github.com/maycol18ap/Pachamole/pull/60) · [Live application](https://pachamole.up.railway.app/)
-
-### [MiniJira](https://github.com/fernandodaniel19/MiniJira) — Web application project
-
-A project and task management application built with ASP.NET Core MVC (.NET 8), C#, Entity Framework Core and SQL Server. It demonstrates the repository pattern, relational data modelling and authenticated CRUD workflows.
-
-[View repository and documentation](https://github.com/fernandodaniel19/MiniJira)
-
 ## Learning & interests
 
 | Area | What I'm developing |
@@ -76,17 +58,3 @@ A project and task management application built with ASP.NET Core MVC (.NET 8), 
 | Data & AI | Python, exploratory data analysis and unsupervised learning |
 | Networking | Cisco networking fundamentals and Packet Tracer labs |
 | Security | Secure authentication, authorization and API protection |
-
-## GitHub activity
-
-Follow my [contributions](https://github.com/fernandodaniel19?tab=overview) and [repositories](https://github.com/fernandodaniel19?tab=repositories) to see what I'm building and learning.
-
----
-
-<div align="center">
-
-**Always learning. Building with purpose.**
-
-Thanks for visiting my profile.
-
-</div>
