@@ -1,0 +1,73 @@
+name: GitHub activity
+on:
+  schedule:
+    - cron: '23 10 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/activity.yml']
+permissions:
+  contents: write
+concurrency: profile-activity
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Render account contributions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, subprocess
+          from datetime import datetime, timezone
+
+          def api(*args):
+              return json.loads(subprocess.check_output(['gh','api',*args]))
+
+          def query(fields):
+              return api('graphql','-f','query={user(login:"fernandodaniel19"){' + fields + '}}')['data']['user']['contributionsCollection']
+
+          now = datetime.now(timezone.utc)
+          years = query('contributionsCollection { contributionYears }')['contributionYears']
+          metrics = dict(Commit='Commits', PullRequest='Pull requests', Issue='Issues', PullRequestReview='Reviews', Repository='Repos created')
+          totals = [0] * len(metrics)
+          counts = {}
+          for year in sorted(set(years + [now.year])):
+              end = now.strftime('%Y-%m-%dT%H:%M:%SZ') if year == now.year else f'{year}-12-31T23:59:59Z'
+              fields = ' '.join('total' + key + 'Contributions' for key in metrics)
+              args = f'from:"{year}-01-01T00:00:00Z",to:"{end}"'
+              stats = query('contributionsCollection(' + args + '){' + fields + ' contributionCalendar { totalContributions }}')
+              counts[year] = stats['contributionCalendar']['totalContributions']
+              for i, key in enumerate(metrics):
+                  totals[i] += stats['total' + key + 'Contributions']
+
+          svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 294" width="1080" height="294">',
+                 '<rect width="1080" height="294" rx="20" fill="#0b192c"/>',
+                 '<g font-family="Segoe UI,Arial,sans-serif">']
+          mint = '#53e3ce'
+          def label(x,y,value,size=20,color='#a8bed6',weight=400,anchor='start'):
+              svg.append(f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}">{value}</text>')
+          label(36,45,'GITHUB   /   ALL YEARS',19,mint,700)
+          label(1044,45,now.strftime('Updated %d %b %Y UTC'),18,anchor='end')
+          label(36,105,f'{sum(counts.values()):,} contributions',40,'#f5faff',700)
+          recent = list(counts.items())[-5:]
+          step = 500 / len(recent)
+          for i,(year,value) in enumerate(recent):
+              x = 548 + step*i
+              h = 55 * value / max(1,max(v for _,v in recent))
+              svg.append(f'<rect x="{x}" y="{138-h}" width="{step-12}" height="{max(2,h)}" rx="3" fill="#207c88"/>')
+              label(x+(step-12)/2,130-h,f'{value:,}',17,mint,600,'middle')
+              label(x+(step-12)/2,160,year,16,anchor='middle')
+          label(36,145,'Across repositories on GitHub',21)
+          svg.append('<path d="M36 181H1044" stroke="#29435e"/>')
+          for i,(title,value) in enumerate(zip(metrics.values(),totals)):
+              label(36+207*i,232,f'{value:,}',34,mint,700)
+              label(36+207*i,265,title)
+          svg.append('</g></svg>')
+          path = 'repos/' + os.environ['GITHUB_REPOSITORY'] + '/contents/activity.svg'
+          old = api(path)
+          content = '\n'.join(svg).encode()
+          if base64.b64decode(old['content']) != content:
+              api(path,'-X','PUT','-f','message=Refresh GitHub activity','-f','sha='+old['sha'],'-f','content='+base64.b64encode(content).decode())
+          print(counts, totals)
+          PY
